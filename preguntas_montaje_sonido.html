@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preguntas tipo test de montaje y sonido</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #5f6c7b;
+      --accent: #2563eb;
+      --border: #d9e2ec;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111827;
+      color: white;
+      padding: 2.5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 .5rem;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+    }
+
+    header p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 1.05rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: .8rem;
+      flex-wrap: wrap;
+      padding: 1rem;
+      background: white;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+      padding: .55rem .8rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: #f8fafc;
+    }
+
+    main {
+      width: min(100%, 1050px);
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .question {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.2rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 8px 25px rgba(15, 23, 42, .05);
+    }
+
+    .question h2 {
+      margin: 0 0 .7rem;
+      font-size: 1.05rem;
+      color: #0f172a;
+    }
+
+    ol.options {
+      margin: 0;
+      padding-left: 1.3rem;
+    }
+
+    .answers {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 18px;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .answers h2 {
+      margin-top: 0;
+      color: #1e3a8a;
+    }
+
+    .answer-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: .6rem;
+    }
+
+    .answer-item {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: .65rem;
+      text-align: center;
+      font-weight: 700;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        position: static;
+        align-items: stretch;
+      }
+
+      nav a {
+        width: 100%;
+        text-align: center;
+      }
+
+      .question {
+        padding: 1rem;
+        border-radius: 14px;
+      }
+
+      .answer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Preguntas tipo test</h1>
+    <p>Montaje, edición, imagen y sonido. Respuestas al final.</p>
+  </header>
+
+  <nav>
+    <a href="apuntes_montaje_sonido.html">Apuntes</a>
+    <a href="preguntas_montaje_sonido.html">Preguntas tipo test</a>
+  </nav>
+
+  <main>
+    <article class="question"><h2>1. ¿Cuál era una característica del cine de vistas de 1895?</h2><ol class="options" type="A"><li>Uso avanzado del montaje paralelo.</li><li>Cámara fija y plano único.</li><li>Abundancia de primeros planos psicológicos.</li><li>Sonido sincronizado con diálogos.</li></ol></article>
+    <article class="question"><h2>2. El montaje narrativo tiene como función principal:</h2><ol class="options" type="A"><li>Romper la continuidad espacial.</li><li>Crear asociaciones simbólicas abstractas.</li><li>Contar una historia de forma clara.</li><li>Provocar confusión en el espectador.</li></ol></article>
+    <article class="question"><h2>3. El montaje expresivo busca principalmente:</h2><ol class="options" type="A"><li>Ocultar siempre los cortes.</li><li>Transmitir ideas o emociones.</li><li>Mantener estrictamente el eje de 180 grados.</li><li>Evitar cualquier interpretación simbólica.</li></ol></article>
+    <article class="question"><h2>4. ¿Qué caracteriza al montaje invisible?</h2><ol class="options" type="A"><li>Que el espectador percibe todos los cortes claramente.</li><li>Que los cortes pasan desapercibidos y mantienen la continuidad.</li><li>Que no existe relación entre planos.</li><li>Que siempre usa música de contraste.</li></ol></article>
+    <article class="question"><h2>5. El montaje analítico se caracteriza por:</h2><ol class="options" type="A"><li>Mostrar toda la escena en un solo plano general.</li><li>Fragmentar la escena en varios planos.</li><li>Eliminar el punto de vista del espectador.</li><li>Evitar los planos detalle.</li></ol></article>
+    <article class="question"><h2>6. El montaje sintético suele usar:</h2><ol class="options" type="A"><li>Muchos cortes rápidos.</li><li>Planos detalle constantes.</li><li>Planos más generales y menos cortes.</li><li>Saltos de imagen intencionados.</li></ol></article>
+    <article class="question"><h2>7. La ceguera en la edición significa que:</h2><ol class="options" type="A"><li>El espectador no ve la pantalla.</li><li>La imagen pierde luminancia.</li><li>El espectador no percibe conscientemente muchos cortes.</li><li>El sonido desaparece durante el montaje.</li></ol></article>
+    <article class="question"><h2>8. El raccord sirve para:</h2><ol class="options" type="A"><li>Romper la continuidad narrativa.</li><li>Mantener la conexión lógica entre planos.</li><li>Aumentar el volumen del audio.</li><li>Cambiar el color de la imagen.</li></ol></article>
+    <article class="question"><h2>9. ¿Cuál de estos elementos puede formar parte del raccord?</h2><ol class="options" type="A"><li>Mirada.</li><li>Movimiento.</li><li>Posición de objetos.</li><li>Todas las anteriores.</li></ol></article>
+    <article class="question"><h2>10. La regla del eje de 180 grados sirve para:</h2><ol class="options" type="A"><li>Controlar el volumen del sonido.</li><li>Mantener la orientación espacial entre personajes.</li><li>Corregir la crominancia.</li><li>Crear siempre montaje de atracciones.</li></ol></article>
+    <article class="question"><h2>11. Si se rompe mal el eje de 180 grados, puede ocurrir que:</h2><ol class="options" type="A"><li>Los personajes parezcan cambiar de posición.</li><li>El sonido gane realismo.</li><li>El plano sea más luminoso.</li><li>El montaje se vuelva necesariamente subjetivo.</li></ol></article>
+    <article class="question"><h2>12. La regla de 30 grados evita:</h2><ol class="options" type="A"><li>El exceso de música.</li><li>La saturación del color.</li><li>El salto visual entre planos demasiado parecidos.</li><li>La falta de sonido ambiente.</li></ol></article>
+    <article class="question"><h2>13. Un jump cut es:</h2><ol class="options" type="A"><li>Un cambio de plano completamente invisible.</li><li>Un corte brusco dentro de una misma acción o entre planos muy similares.</li><li>Un plano general sin cortes.</li><li>Una técnica exclusiva del sonido.</li></ol></article>
+    <article class="question"><h2>14. ¿Cuál es la diferencia correcta?</h2><ol class="options" type="A"><li>Todo salto de imagen es un match cut.</li><li>Todo jump cut es un salto de imagen, pero no todo salto de imagen es jump cut.</li><li>El jump cut solo existe en el cine mudo.</li><li>El salto de imagen siempre es un error de color.</li></ol></article>
+    <article class="question"><h2>15. Según la regla de 6 de Walter Murch, el criterio más importante del corte es:</h2><ol class="options" type="A"><li>Continuidad 3D.</li><li>Dirección de la mirada.</li><li>Emoción.</li><li>Continuidad 2D.</li></ol></article>
+    <article class="question"><h2>16. En la regla de 6, la historia aparece:</h2><ol class="options" type="A"><li>Después de la emoción.</li><li>Antes de la emoción.</li><li>Como último criterio.</li><li>No aparece.</li></ol></article>
+    <article class="question"><h2>17. El montaje de atracciones se asocia principalmente con:</h2><ol class="options" type="A"><li>Eisenstein.</li><li>Lumière.</li><li>Walt Disney.</li><li>Hitchcock exclusivamente.</li></ol></article>
+    <article class="question"><h2>18. El montaje de atracciones busca:</h2><ol class="options" type="A"><li>Registrar la realidad sin intervenir.</li><li>Provocar un impacto emocional o intelectual.</li><li>Eliminar la interpretación del espectador.</li><li>Mantener siempre un plano único.</li></ol></article>
+    <article class="question"><h2>19. El montaje asociativo por semejanza une planos porque:</h2><ol class="options" type="A"><li>Son opuestos.</li><li>Se parecen visual o conceptualmente.</li><li>No tienen relación.</li><li>Comparten el mismo nivel de volumen.</li></ol></article>
+    <article class="question"><h2>20. El montaje asociativo por contraste une planos porque:</h2><ol class="options" type="A"><li>Son idénticos.</li><li>Se oponen y generan tensión.</li><li>Tienen la misma duración.</li><li>Usan el mismo encuadre.</li></ol></article>
+    <article class="question"><h2>21. El montaje subjetivo sirve para mostrar:</h2><ol class="options" type="A"><li>Solo la posición de la cámara.</li><li>La percepción o estado mental de un personaje.</li><li>La continuidad técnica del rodaje.</li><li>La escala IRE de la imagen.</li></ol></article>
+    <article class="question"><h2>22. La composición se refiere a:</h2><ol class="options" type="A"><li>La organización de elementos dentro del encuadre.</li><li>La unión de varias secuencias sonoras.</li><li>La corrección del volumen.</li><li>La eliminación de planos.</li></ol></article>
+    <article class="question"><h2>23. La luminancia se relaciona con:</h2><ol class="options" type="A"><li>El brillo de la imagen.</li><li>El sonido ambiente.</li><li>La interpretación del actor.</li><li>El montaje paralelo.</li></ol></article>
+    <article class="question"><h2>24. La crominancia se relaciona con:</h2><ol class="options" type="A"><li>El color.</li><li>La duración del plano.</li><li>La continuidad sonora.</li><li>El eje de 180 grados.</li></ol></article>
+    <article class="question"><h2>25. El paisaje sonoro está formado por:</h2><ol class="options" type="A"><li>Solo la música.</li><li>Solo los diálogos.</li><li>Ambiente, efectos, Foley y atmósferas.</li><li>Únicamente el silencio.</li></ol></article>
+    <article class="question"><h2>26. El Foley consiste en:</h2><ol class="options" type="A"><li>Cambiar el color de la imagen.</li><li>Recrear sonidos de acciones en estudio.</li><li>Cortar entre planos similares.</li><li>Mantener el eje de 180 grados.</li></ol></article>
+    <article class="question"><h2>27. El contrapunto sonoro ocurre cuando:</h2><ol class="options" type="A"><li>El sonido refuerza literalmente la imagen.</li><li>El sonido contradice o tensiona la imagen.</li><li>No hay sonido.</li><li>Solo se usan diálogos.</li></ol></article>
+    <article class="question"><h2>28. El efecto Kuleshov sonoro demuestra que:</h2><ol class="options" type="A"><li>Una imagen siempre significa lo mismo.</li><li>El sonido puede cambiar el significado de una misma imagen.</li><li>El sonido no influye en la interpretación.</li><li>El montaje solo depende de la cámara.</li></ol></article>
+    <article class="question"><h2>29. La focalización sonora subjetiva aparece cuando:</h2><ol class="options" type="A"><li>Oímos la escena como la percibe un personaje.</li><li>El sonido desaparece.</li><li>La cámara cambia 30 grados.</li><li>Se usa un plano general.</li></ol></article>
+    <article class="question"><h2>30. La diferencia entre realismo y naturalismo sonoro es que:</h2><ol class="options" type="A"><li>El realismo busca credibilidad organizada y el naturalismo una sensación más cruda o cotidiana.</li><li>El naturalismo siempre elimina el sonido ambiente.</li><li>El realismo solo existe en cine mudo.</li><li>Son exactamente lo mismo.</li></ol></article>
+
+    <section class="answers">
+      <h2>Respuestas</h2>
+      <div class="answer-grid">
+        <div class="answer-item">1. B</div><div class="answer-item">2. C</div><div class="answer-item">3. B</div><div class="answer-item">4. B</div><div class="answer-item">5. B</div>
+        <div class="answer-item">6. C</div><div class="answer-item">7. C</div><div class="answer-item">8. B</div><div class="answer-item">9. D</div><div class="answer-item">10. B</div>
+        <div class="answer-item">11. A</div><div class="answer-item">12. C</div><div class="answer-item">13. B</div><div class="answer-item">14. B</div><div class="answer-item">15. C</div>
+        <div class="answer-item">16. A</div><div class="answer-item">17. A</div><div class="answer-item">18. B</div><div class="answer-item">19. B</div><div class="answer-item">20. B</div>
+        <div class="answer-item">21. B</div><div class="answer-item">22. A</div><div class="answer-item">23. A</div><div class="answer-item">24. A</div><div class="answer-item">25. C</div>
+        <div class="answer-item">26. B</div><div class="answer-item">27. B</div><div class="answer-item">28. B</div><div class="answer-item">29. A</div><div class="answer-item">30. A</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Página de preguntas creada a partir de apuntes de montaje y sonido.
+  </footer>
+</body>
+</html>

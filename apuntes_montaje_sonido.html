@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apuntes de montaje y sonido</title>
+  <style>
+    :root {
+      --bg: #f4f6f8;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #5f6c7b;
+      --accent: #2563eb;
+      --border: #d9e2ec;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111827;
+      color: white;
+      padding: 2.5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 .5rem;
+      font-size: clamp(1.8rem, 4vw, 3rem);
+    }
+
+    header p {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 1.05rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: .8rem;
+      flex-wrap: wrap;
+      padding: 1rem;
+      background: white;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 700;
+      padding: .55rem .8rem;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: #f8fafc;
+    }
+
+    main {
+      width: min(100%, 1050px);
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1.5rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 8px 25px rgba(15, 23, 42, .05);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: #0f172a;
+      font-size: 1.45rem;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: .45rem;
+    }
+
+    h3 {
+      margin-bottom: .2rem;
+      color: #1e3a8a;
+      font-size: 1.1rem;
+    }
+
+    ul { padding-left: 1.2rem; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem;
+    }
+
+    .key {
+      border-left: 5px solid var(--accent);
+      background: #eff6ff;
+      padding: 1rem;
+      border-radius: 12px;
+      margin-top: 1rem;
+      font-weight: 700;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        position: static;
+        align-items: stretch;
+      }
+
+      nav a {
+        width: 100%;
+        text-align: center;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 1rem;
+        border-radius: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Apuntes de montaje y sonido</h1>
+    <p>Resumen sencillo y organizado para estudiar teoría audiovisual.</p>
+  </header>
+
+  <nav>
+    <a href="apuntes_montaje_sonido.html">Apuntes</a>
+    <a href="preguntas_montaje_sonido.html">Preguntas tipo test</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>1. Evolución del montaje</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>Cine de vistas, 1895</h3>
+          <p>El cine inicial se basaba en el plano único. La cámara permanecía fija y registraba escenas cotidianas, paisajes o acciones completas.</p>
+          <ul>
+            <li>Cámara fija.</li>
+            <li>Un solo plano.</li>
+            <li>Ausencia de montaje complejo.</li>
+            <li>Escenas cotidianas: trenes, fábricas, paisajes.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Cine primitivo, hacia 1902</h3>
+          <p>Empiezan las primeras formas de organización visual: tamaño de plano, distancia de cámara y personajes en plano general.</p>
+          <ul>
+            <li>Poca continuidad entre planos.</li>
+            <li>Cámara todavía bastante estática.</li>
+            <li>Lenguaje audiovisual en construcción.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="key">Desde 1903 se amplía el lenguaje: múltiples puntos de vista, raccord, organización del espacio-tiempo y montaje paralelo.</div>
+    </section>
+
+    <section>
+      <h2>2. Montaje narrativo y montaje expresivo</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>Montaje narrativo</h3>
+          <p>Sirve para contar una historia de forma clara. Busca continuidad y suele pasar desapercibido.</p>
+          <ul>
+            <li>Ordena la acción.</li>
+            <li>Facilita la comprensión.</li>
+            <li>Tiende al montaje invisible.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Montaje expresivo</h3>
+          <p>Sirve para transmitir ideas, emociones o interpretaciones. Puede hacer visible el corte y romper la continuidad.</p>
+          <ul>
+            <li>Usa asociaciones.</li>
+            <li>Genera choque entre planos.</li>
+            <li>Busca impacto simbólico o emocional.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Montaje analítico y montaje sintético</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>Montaje analítico</h3>
+          <p>Fragmenta la escena en varios planos: plano general, primer plano, plano detalle, reacción, objeto o mirada.</p>
+          <p>Dirige más la atención del espectador y utiliza más cortes.</p>
+        </div>
+        <div class="box">
+          <h3>Montaje sintético</h3>
+          <p>Muestra la escena de forma más global, con menos cortes y planos más generales.</p>
+          <p>Permite observar la acción de manera más completa.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Continuidad, raccord y ceguera en la edición</h2>
+      <p>La continuidad busca que los planos encajen entre sí para que el espectador no se desoriente. El raccord es la conexión lógica entre planos.</p>
+      <ul>
+        <li><strong>Raccord de mirada:</strong> mantiene la dirección de lo que mira un personaje.</li>
+        <li><strong>Raccord de movimiento:</strong> conserva la continuidad de una acción.</li>
+        <li><strong>Raccord de posición:</strong> mantiene la ubicación de personajes y objetos.</li>
+        <li><strong>Raccord de luz y sonido:</strong> evita cambios bruscos no justificados.</li>
+      </ul>
+      <div class="key">La ceguera en la edición significa que el espectador no percibe conscientemente muchos cortes porque el montaje está construido para parecer natural.</div>
+    </section>
+
+    <section>
+      <h2>5. Reglas básicas de continuidad</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>Regla del eje de 180 grados</h3>
+          <p>Mantiene la orientación espacial entre personajes u objetos. Si se rompe mal, los personajes pueden parecer cambiados de lado.</p>
+        </div>
+        <div class="box">
+          <h3>Regla de 30 grados</h3>
+          <p>Si se corta entre dos planos del mismo sujeto, la cámara debe cambiar al menos 30 grados para evitar un salto visual incómodo.</p>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="box">
+          <h3>Match action</h3>
+          <p>Corte que mantiene una misma acción entre dos planos. Ejemplo: abrir una puerta en un plano y terminar de abrirla en otro.</p>
+        </div>
+        <div class="box">
+          <h3>Match cut</h3>
+          <p>Corte que une dos planos por semejanza visual, formal o simbólica.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>6. Jump cut y salto de imagen</h2>
+      <p>El salto de imagen es cualquier discontinuidad visual brusca. El jump cut es un tipo concreto de salto producido cuando se corta dentro de una misma acción o entre planos demasiado parecidos.</p>
+      <div class="key">Todo jump cut es un salto de imagen, pero no todo salto de imagen es necesariamente un jump cut.</div>
+    </section>
+
+    <section>
+      <h2>7. Regla de 6 de Walter Murch</h2>
+      <p>La regla de 6 sirve para valorar si un corte funciona bien. Sus criterios, de mayor a menor importancia, son:</p>
+      <ol>
+        <li>Emoción.</li>
+        <li>Historia.</li>
+        <li>Ritmo.</li>
+        <li>Dirección de la mirada.</li>
+        <li>Continuidad espacial en 2D.</li>
+        <li>Continuidad espacial en 3D.</li>
+      </ol>
+      <div class="key">Un corte puede tolerar pequeños fallos de continuidad si conserva bien la emoción y la historia.</div>
+    </section>
+
+    <section>
+      <h2>8. Montaje de atracciones y montaje asociativo</h2>
+      <p>El montaje de atracciones, asociado a Eisenstein, une planos para provocar un impacto emocional o intelectual. No busca solo continuidad, sino reacción.</p>
+      <div class="grid">
+        <div class="box">
+          <h3>Asociativo por semejanza</h3>
+          <p>Une planos que se parecen visual o conceptualmente. Ejemplo: una rueda girando y un reloj girando.</p>
+        </div>
+        <div class="box">
+          <h3>Asociativo por contraste</h3>
+          <p>Une planos opuestos para generar tensión o crítica. Ejemplo: lujo frente a pobreza.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>9. Montaje subjetivo y composición</h2>
+      <p>El montaje subjetivo muestra la percepción o el estado mental de un personaje: lo que ve, recuerda, imagina o siente.</p>
+      <p>La composición organiza los elementos dentro del encuadre: posición, luz, color, profundidad, espacio vacío y relación figura-fondo.</p>
+      <div class="key">El montaje subjetivo depende de la sucesión de planos; la composición depende de cómo está construida cada imagen.</div>
+    </section>
+
+    <section>
+      <h2>10. Imagen: luminancia y crominancia</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>Luminancia</h3>
+          <p>Información de brillo de la imagen. En vídeo se asocia a la escala IRE: 0 IRE corresponde al negro y 100 IRE al blanco.</p>
+        </div>
+        <div class="box">
+          <h3>Crominancia</h3>
+          <p>Información de color. Incluye tono y saturación. Es importante para la corrección de color, especialmente en tonos de piel.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>11. Sonido audiovisual</h2>
+      <p>El sonido se organiza en voz, ambiente, música y efectos. Puede dar continuidad, reforzar emociones, construir atmósfera, guiar la atención o generar contraste.</p>
+      <ul>
+        <li><strong>Paisaje sonoro:</strong> conjunto de sonidos que construyen un espacio.</li>
+        <li><strong>Foley:</strong> recreación en estudio de sonidos de acciones, como pasos, golpes o ropa.</li>
+        <li><strong>Contrapunto sonoro:</strong> el sonido contradice o tensiona la imagen.</li>
+        <li><strong>Efecto Kuleshov sonoro:</strong> una misma imagen cambia de significado según el sonido que la acompaña.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>12. Focalización sonora, realismo y naturalismo</h2>
+      <div class="grid">
+        <div class="box">
+          <h3>Focalización sonora objetiva</h3>
+          <p>Escuchamos la escena como si el sonido perteneciera al espacio externo.</p>
+        </div>
+        <div class="box">
+          <h3>Focalización sonora subjetiva</h3>
+          <p>Escuchamos la escena como la percibe un personaje, por ejemplo con sonidos exagerados, distorsionados o lejanos.</p>
+        </div>
+      </div>
+      <p><strong>Realismo:</strong> sonido creíble, aunque organizado. <strong>Naturalismo:</strong> sonido más crudo, cotidiano y menos estilizado.</p>
+    </section>
+  </main>
+
+  <footer>
+    Página de estudio creada a partir de apuntes de montaje y sonido.
+  </footer>
+</body>
+</html>
